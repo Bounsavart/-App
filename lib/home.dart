@@ -27,7 +27,7 @@ class Home extends StatelessWidget {
                   Navigator.pushNamed(context, '/imageslider');
                 },
                 child: Text(
-                  "ກດເລຍ",
+                  "ກົດເລີຍ",
                   style: TextStyle(
                     fontSize: 25,
                     color: Colors.pink,

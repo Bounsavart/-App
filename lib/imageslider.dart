@@ -9,17 +9,14 @@ class Imageslider extends StatefulWidget {
 }
 
 class _ImageSliderState extends State<Imageslider> {
-  // เก็บ index ของรูปที่กำลังแสดงอยู่
   int currentIndex = 0;
 
-  // รายการรูปภาพ
   final List<String> images = [
     'assets/images/man2.jpg',
     'assets/images/man4.jpg',
     'assets/images/man5.jpg',
   ];
 
-  // ไปหน้าต่อไป
   void nextImage() {
     setState(() {
       if (currentIndex < images.length - 1) {
@@ -28,7 +25,6 @@ class _ImageSliderState extends State<Imageslider> {
     });
   }
 
-  // ย้อนกลับ
   void previousImage() {
     setState(() {
       if (currentIndex > 0) {
@@ -65,7 +61,6 @@ class _ImageSliderState extends State<Imageslider> {
               ),
               const SizedBox(height: 20),
 
-              // แสดงรูปปัจจุบัน
               ClipRRect(
                 borderRadius: BorderRadius.circular(12),
                 child: Image.asset(
@@ -78,7 +73,6 @@ class _ImageSliderState extends State<Imageslider> {
 
               const SizedBox(height: 20),
 
-              // ปุ่ม Previous / Next
               Row(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
